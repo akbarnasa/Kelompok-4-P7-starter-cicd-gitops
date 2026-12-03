@@ -28,7 +28,7 @@ spec:
           # Ganti OWNER (huruf kecil) dan tag dengan hasil CI terakhir, misalnya sha-1a2b3c4.
           # Mengubah baris ini lalu commit = merilis versi baru (GitOps).
           # Ganti owner ghcr.io/akbarnasa/aq-service:sha-8e2cc6c
-          image: ghcr.io/akbarnasa/aq-service:sha-8e2cc6c
+          image: ghcr.io/akbarnasa/aq-service:sha-b695bb0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
